@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherCast</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+</head>
+
+<body class="container mt-4">
+
+<div class="login-box">
+    <form>
+        <input type="text" placeholder="Login" class="login-input">
+        <input type="password" placeholder="Hasło" class="login-input">
+    </form>
+</div>
+
+<div class="maincontainer">
+    <h1 class="text-center mb-4">WeatherCast</h1>
+
+    <form id="weatherForm" class="text-center mb-4">
+        <input type="text" id="city" placeholder="Podaj miasto" required class="form-control w-50 mx-auto mb-2">
+        <input type="date" id="date" class="form-control w-50 mx-auto mb-2">
+        <button class="btn btn-primary">Sprawdź pogodę</button>
+    </form>
+
+    <p id="error" class="alert alert-danger text-center" style="display:none"></p>
+
+    <div id="result"></div>
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
